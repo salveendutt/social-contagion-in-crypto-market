@@ -1,0 +1,58 @@
+{
+  "simulation_params": {
+    "n_agents": 500,
+    "n_days": 500,
+    "seed": 42
+  },
+  "threshold_analysis": {
+    "fomo_analysis": {
+      "extreme_greed_avg_panic_buy": 83.26729264475743,
+      "neutral_avg_panic_buy": 15.823400365630713,
+      "fear_avg_panic_buy": 0.27928692699490665
+    },
+    "fud_analysis": {
+      "extreme_fear_avg_panic_sell": 75.50084889643463,
+      "neutral_avg_panic_sell": 10.882266910420476,
+      "greed_avg_panic_sell": 0.012832550860719874
+    },
+    "correlations": {
+      "fg_panic_buy_corr": 0.7790136390612685,
+      "fg_panic_sell_corr": -0.80010679512712,
+      "social_panic_buy_corr": 0.4773685361608398,
+      "social_panic_sell_corr": -0.4056265307911934
+    },
+    "avg_herding_index": 58.98351082102371,
+    "max_herding_index": 100.0,
+    "herding_volatility": 38.990533737571354
+  },
+  "regime_comparison": {
+    "bull_market": {
+      "n_periods": 939,
+      "avg_panic_buy": 68.65963791267305,
+      "avg_panic_sell": 0.15910543130990415,
+      "max_panic_buy": 100.0,
+      "avg_herding": 68.81874334398296,
+      "dominant_behavior": "FOMO"
+    },
+    "bear_market": {
+      "n_periods": 1230,
+      "avg_panic_buy": 0.3892682926829269,
+      "avg_panic_sell": 73.89382113821138,
+      "max_panic_sell": 100.0,
+      "avg_herding": 74.2830894308943,
+      "dominant_behavior": "FUD"
+    }
+  },
+  "contagion_speed": {
+    "fomo_contagion": {
+      "avg_spread_rate": 2.4494142705005326,
+      "max_spread_rate": 100.0,
+      "volatility": 29.49655661262804
+    },
+    "fud_contagion": {
+      "avg_spread_rate": 2.7023596419853533,
+      "max_spread_rate": 98.6,
+      "volatility": 31.037842342759667
+    }
+  }
+}
